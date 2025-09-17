@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GitHub User Explorer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>⚡ GitHub User Explorer</h1>
+    <button id="theme-toggle">🌙 Dark Mode</button>
+  </header>
+
+  <main>
+    <div class="search-box">
+      <input type="text" id="username" placeholder="Enter GitHub username..." />
+      <button id="search-btn">Search</button>
+    </div>
+
+    <div id="loader" class="hidden">Loading...</div>
+    <div id="user-card"></div>
+  </main>
+
+  <footer>
+    <p>Built with ❤️ using Core JS</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
